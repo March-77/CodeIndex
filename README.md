@@ -86,7 +86,7 @@ npm run dev
 
 - `http://127.0.0.1:5173`
 
-前端已在 [vite.config.js](C:\Users\Zherui\Desktop\CodeIndex\frontend\vite.config.js) 中把 `/api` 代理到本地 `8000` 端口。
+前端已在 [`frontend/vite.config.js`](frontend/vite.config.js) 中把 `/api` 代理到本地 `8000` 端口。
 
 ## 主要接口
 
